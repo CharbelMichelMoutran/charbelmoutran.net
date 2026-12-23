@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.charbelmoutran.net" }],
+      "destination": "https://charbelmoutran.net/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "charbelmoutran-net.vercel.app" }],
+      "destination": "https://charbelmoutran.net/:path*",
+      "permanent": true
+    }
+  ]
+}
